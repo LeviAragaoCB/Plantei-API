@@ -1,8 +1,7 @@
 import { DataTypes } from "sequelize";
-import { sequelize } from "../config/database";
-import { type } from "os";
+import { sequelize } from "../config/database.js";
 
-const Produto = sequelize.define('Produto', {
+export const Produto = sequelize.define('Produto', {
     nome: {
         type: DataTypes.STRING(250),
         allowNull: false,
